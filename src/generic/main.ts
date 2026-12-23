@@ -1,11 +1,11 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
-/* Copyright © 2026 Inkdex */
+// SPDX-FileCopyrightText: 2026 The Inkdex maintainers
+//
+// SPDX-License-Identifier: AGPL-3.0-or-later
 
+import type { ContentRating, PaperbackInterceptor } from "@paperback/types";
 import {
   BasicRateLimiter,
-  ContentRating,
   DiscoverSectionType,
-  PaperbackInterceptor,
   type Chapter,
   type ChapterDetails,
   type ChapterProviding,
