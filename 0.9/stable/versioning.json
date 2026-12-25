@@ -1,8 +1,8 @@
 {
-  "buildTime": "2026-12-25T19:52:58.186Z",
+  "buildTime": "2026-12-25T19:59:51.523Z",
   "builtWith": {
-    "toolchain": "1.0.0-alpha.92",
-    "types": "1.0.0-alpha.92"
+    "toolchain": "1.0.0-alpha.95",
+    "types": "1.0.0-alpha.95"
   },
   "repository": {
     "name": "Liliana Extensions (0.9)",
@@ -12,7 +12,7 @@
     {
       "name": "MangaKoma",
       "description": "Extension that pulls content from mangakoma.net.",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "icon": "icon.png",
       "language": "ja",
       "contentRating": "MATURE",
@@ -33,7 +33,7 @@
     {
       "name": "ManhuaPlus",
       "description": "Extension that pulls content from manhuaplus.org.",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "icon": "icon.png",
       "language": "en",
       "contentRating": "MATURE",
@@ -54,7 +54,7 @@
     {
       "name": "Raw1001",
       "description": "Extension that pulls content from raw1001.net.",
-      "version": "1.0.0-alpha.2",
+      "version": "1.0.0-alpha.3",
       "icon": "icon.png",
       "language": "ja",
       "contentRating": "MATURE",
